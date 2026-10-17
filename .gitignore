@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+fields_v2.npz
+figures/*
+!figures/.gitkeep
+reproduce_all.log

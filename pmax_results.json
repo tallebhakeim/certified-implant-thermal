@@ -1,0 +1,8 @@
+{
+ "baseline | cortex <= 1.0 K": 0.21588134765625,
+ "baseline | cortex <= 2.0 K": 0.46783447265625,
+ "baseline | surface <= 2.0 K": 0.22540283203125,
+ "stacked worst case | cortex <= 1.0 K": 0.06829833984375,
+ "stacked worst case | cortex <= 2.0 K": 0.162109375,
+ "stacked worst case | surface <= 2.0 K": 0.10064697265625
+}

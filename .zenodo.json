@@ -1,0 +1,15 @@
+{
+  "title": "Certified thermal bounds for an inductively charged cortical implant: code and data",
+  "description": "<p>Code and data accompanying the article <em>Guaranteed goal-oriented bounds on the local temperature rise of an inductively charged cortical implant</em> (H. Talleb).</p><p>Guaranteed two-sided bounds, built on equilibrated Raviart-Thomas fluxes, bracket the exact Pennes temperature rise of an axisymmetric head model with a cranial implant and a 13.56 MHz inductive link, averaged over cortical cells and implant faces. <code>reproduce_all.py</code> regenerates every number, table and figure. Includes closed-form benchmarks, an independent 3D solver, a comparison with the grid convergence index, a reproduction of the published measurements of Kim et al. (2007) and the log of the literature search.</p>",
+  "license": "mit",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Talleb, Hakeim",
+      "affiliation": "Sorbonne Universite, CNRS, Laboratoire de Genie Electrique et Electronique de Paris, 75252, Paris, France; Universite Paris-Saclay, CentraleSupelec, CNRS, Laboratoire de Genie Electrique et Electronique de Paris, 91192, Gif-sur-Yvette, France",
+      "orcid": "0000-0002-2734-6242"
+    }
+  ],
+  "keywords": ["cortical implant", "Pennes bioheat equation", "guaranteed error bounds",
+               "goal-oriented error estimation", "equilibrated flux", "inductive power transfer"]
+}

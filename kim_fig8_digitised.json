@@ -1,0 +1,35 @@
+{
+ "in_vitro": [
+  [
+   13.51,
+   0.883
+  ],
+  [
+   26.02,
+   1.655
+  ],
+  [
+   39.2,
+   2.646
+  ]
+ ],
+ "in_vivo": [
+  [
+   -0.05,
+   -0.002
+  ],
+  [
+   12.56,
+   0.708
+  ],
+  [
+   25.77,
+   1.404
+  ],
+  [
+   38.15,
+   1.9
+  ]
+ ],
+ "note": "Kim et al. 2007 IEEE TNSRE Fig. 8, raster image xref 218, marker bbox centres, axes calibrated on tick marks (x: 4 ticks, y: 7 ticks). Reported slopes: 0.067 (in vitro), 0.050 (in vivo) degC/mW."
+}

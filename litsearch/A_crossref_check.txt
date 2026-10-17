@@ -1,0 +1,37 @@
+10.1109/TNSRE.2007.908429 | OK | Kim et al. | 2007 | Thermal Impact of an Active 3-D Microelectrode Array Implanted in the Brain | IEEE Transactions on Neural Systems and Rehabilitation Engineering | 15:493-501
+10.1109/TNSRE.2014.2333541 | OK | Mestais et al. | 2015 | WIMAGINE: Wireless 64-Channel ECoG Recording Implant for Long Term Clinical Applications | IEEE Transactions on Neural Systems and Rehabilitation Engineering | 23:10-21
+10.1109/10.605437 | OK | Jingkuang Chen et al. | 1997 | A silicon probe with integrated microheaters for thermal marking and monitoring of neural tissue | IEEE Transactions on Biomedical Engineering | 44:770-774
+10.1088/1741-2560/10/2/026010 | OK | Borton et al. | 2013 | An implantable wireless neural interface for recording cortical circuit dynamics in moving primates | Journal of Neural Engineering | 10:026010
+10.1109/TBCAS.2013.2255874 | OK | Yin et al. | 2013 | A 100-Channel Hermetically Sealed Implantable Device for Chronic Wireless Neurosensing Applications | IEEE Transactions on Biomedical Circuits and Systems | 7:115-128
+10.1088/1741-2560/6/2/026002 | OK | Rizk et al. | 2009 | A fully implantable 96-channel neural data acquisition system | Journal of Neural Engineering | 6:026002
+10.1109/TNSRE.2003.810431 | OK | Mojarradi et al. | 2003 | A miniaturized neuroprosthesis suitable for implantation into the brain | IEEE Transactions on Neural Systems and Rehabilitation Engineering | 11:38-42
+10.3389/fnsys.2015.00069 | OK | Kwon et al. | 2015 | Design, fabrication, and packaging of an integrated, wirelessly-powered optrode array for optogenetics applica | Frontiers in Systems Neuroscience | 9:
+10.1038/s41467-020-20803-y | OK | Kim et al. | 2021 | Soft subdermal implant capable of wireless battery charging and programmable controls for applications in opto | Nature Communications | 12:535
+10.1038/s41378-026-01439-2 | OK | Yoo et al. | 2026 | Battery-free, fully wireless neurostimulation via radiative RF power transfer in freely behaving mice | Microsystems &amp; Nanoengineering | 12:332
+10.3389/fnhum.2021.618626 | OK | Zaer et al. | 2021 | An Intracortical Implantable Brain-Computer Interface for Telemetric Real-Time Recording and Manipulation of N | Frontiers in Human Neuroscience | 15:618626
+10.1109/TNSRE.2016.2634584 | OK | Wang et al. | 2017 | Neural Probes with Integrated Temperature Sensors for Monitoring Retina and Brain Implantation and Stimulation | IEEE Transactions on Neural Systems and Rehabilitation Engineering | 25:1663-1673
+10.1038/nmeth.3536 | OK | Montgomery et al. | 2015 | Wirelessly powered, fully internal optogenetics for brain, spinal and peripheral circuits in mice | Nature Methods | 12:969-974
+10.1016/j.neuron.2016.12.031 | OK | Shin et al. | 2017 | Flexible Near-Field Wireless Optoelectronics as Subdermal Implants for Broad Applications in Optogenetics | Neuron | 93:509-521.e3
+10.1126/science.1232437 | OK | Kim et al. | 2013 | Injectable, Cellular-Scale Optoelectronics with Applications for Wireless Optogenetics | Science | 340:211-216
+10.1038/nbt.3415 | OK | Park et al. | 2015 | Soft, stretchable, fully implantable miniaturized optoelectronic systems for wireless optogenetics | Nature Biotechnology | 33:1280-1286
+10.1038/srep28381 | OK | Scharf et al. | 2016 | Depth-specific optogenetic control in vivo with a scalable, high-density μLED neural probe | Scientific Reports | 6:28381
+10.1038/s41593-025-02127-6 | OK | Wu et al. | 2025 | Patterned wireless transcranial optogenetics generates artificial perception | Nature Neuroscience | 29:234-245
+10.1038/s41467-025-68191-5 | OK | Greer et al. | 2026 | Chronically implantable μLED arrays for optogenetic cortical surface stimulation in mice | Nature Communications | 17:878
+10.3389/fnins.2018.00511 | OK | Matsushita et al. | 2018 | A Fully Implantable Wireless ECoG 128-Channel Recording Device for Human Brain–Machine Interfaces: W-HERBS | Frontiers in Neuroscience | 12:511
+10.3389/fnins.2019.00847 | OK | Sauter-Starace et al. | 2019 | Long-Term Sheep Implantation of WIMAGINE®, a Wireless 64-Channel Electrocorticogram Recorder | Frontiers in Neuroscience | 13:847
+10.1109/TNSRE.2023.3323916 | OK | Serrano-Amenos et al. | 2023 | Power Budget of a Skull Unit in a Fully-Implantable Brain-Computer Interface: Bio-Heat Model | IEEE Transactions on Neural Systems and Rehabilitation Engineering | 31:4029-4039
+10.1038/s41928-025-01509-9 | OK | Jung et al. | 2025 | A wireless subdural-contained brain–computer interface with 65,536 electrodes and 1,024 channels | Nature Electronics | 8:1272-1288
+10.1109/TBME.2011.2171961 | OK | Opie et al. | 2012 | Heating of the Eye by a Retinal Prosthesis: Modeling, Cadaver and In Vivo Study | IEEE Transactions on Biomedical Engineering | 59:339-345
+10.1016/j.neuron.2014.11.010 | OK | Yin et al. | 2014 | Wireless Neurosensor for Full-Spectrum Electrophysiology Recordings during Free Behavior | Neuron | 84:1170-1182
+10.1007/s10439-007-9264-3 | OK | Ibrahim et al. | 2007 | Electromagnetic Power Absorption and Temperature Changes due to Brain Machine Interface Operation | Annals of Biomedical Engineering | 35:825-834
+10.1097/PRS.0000000000010676 | OK | Greene et al. | 2023 | Freeing the Animal Model: A Modular, Wirelessly Powered, Implantable Electronic Platform | Plastic &amp; Reconstructive Surgery | 153:568e-572e
+10.3390/s26030954 | OK | Pedigoni Bulisani et al. | 2026 | Experimental Validation of a Battery-Free RFID-Powered Implantable Neural Sensor and Stimulator | Sensors | 26:954
+10.1038/s41378-019-0061-6 | OK | Khan et al. | 2019 | Inductively coupled, mm-sized, single channel optical neuro-stimulator with intensity enhancer | Microsystems &amp; Nanoengineering | 5:23
+10.1002/bem.22489 | OK | Vöröslakos et al. | 2023 | Brain‐implanted conductors amplify radiofrequency fields in rodents: Advantages and risks | Bioelectromagnetics | 45:139-155
+10.1152/jn.00275.2016 | OK | Podgorski et al. | 2016 | Brain heating induced by near-infrared lasers during multiphoton microscopy | Journal of Neurophysiology | 116:1012-1023
+10.3390/s16101582 | OK | Su et al. | 2016 | A Wireless 32-Channel Implantable Bidirectional Brain Machine Interface | Sensors | 16:1582
+10.1088/1741-2560/8/3/036018 | OK | Rouse et al. | 2011 | A chronic generalized bi-directional brain–machine interface | Journal of Neural Engineering | 8:036018
+10.3389/fnsys.2015.00073 | OK | Zippo et al. | 2015 | A novel wireless recording and stimulating multichannel epicortical grid for supplementing or enhancing the se | Frontiers in Systems Neuroscience | 9:
+10.1109/EMBC44109.2020.9175483 | OK | Serrano-Amenos et al. | 2020 | Thermal Analysis of a Skull Implant in Brain-Computer Interfaces | 2020 42nd Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society (EMBC) | :3066-3069
+10.1016/j.neuron.2020.05.019 | OK | Singer et al. | 2020 | Magnetoelectric Materials for Miniature, Wireless Neural Stimulation at Therapeutic Frequencies | Neuron | 107:631-643.e5
+10.1073/pnas.1920073117 | OK | Burton et al. | 2020 | Wireless, battery-free subdermally implantable photometry systems for chronic recording of neural dynamics | Proceedings of the National Academy of Sciences | 117:2835-2845

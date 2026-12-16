@@ -49,6 +49,11 @@ temperature measurement has been published for a centimetre-scale cranial unit w
 `SYNTHESE.md` is the summary; the four other files are the per-angle logs with their queries. The
 working notes are in French. No full text of any article is redistributed.
 
+## Citation
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25282146 (all versions),
+https://doi.org/10.5281/zenodo.25282147 (version 1.0.0). See `CITATION.cff`.
+
 ## Licence
 
 MIT, see `LICENSE`.
